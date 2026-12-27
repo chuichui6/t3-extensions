@@ -8,7 +8,7 @@ import { currentVisit } from "../src/lib/visit.mjs";
 const base = "https://t3extensions.com";
 const dist = new URL("../dist/", import.meta.url);
 const read = (path) => readFileSync(new URL(path, dist), "utf8");
-const guides = ["/docs", "/docs/updates", "/docs/cli", "/docs/registries", "/docs/publishing", "/docs/schemas"];
+const guides = ["/docs", "/docs/compare", "/docs/updates", "/docs/cli", "/docs/registries", "/docs/publishing", "/docs/schemas"];
 const { listings } = JSON.parse(read("registry.json"));
 const paths = ["/", "/submit", "/privacy", ...guides, ...listings.map(({ slug }) => "/" + slug)];
 const pages = new Map(paths.map((path) => [path, read(path.slice(1) + (path === "/" ? "" : "/") + "index.html")]));
@@ -306,5 +306,27 @@ test("the agent index links to each guide and full text includes the same headin
   for (const path of guides) {
     const markdown = pages.get(path).match(/rel="alternate" type="text\/markdown" href="\/([^"]+)"/)[1];
     assert.ok(full.includes(read(markdown)), markdown);
+  }
+});
+
+test("visitors can compare frontends and find the right installation path with scripts disabled", () => {
+  const home = pages.get("/");
+  assert.match(home, /href="\/docs\/compare"/);
+  assert.equal((home.match(/class="tile-summary"/g) ?? []).length, listings.length);
+  const comparison = read("docs/compare.md");
+  assert.ok(comparison.includes(base + "/tzachbon/agent-map"));
+  assert.ok(comparison.includes(base + "/docs/updates#roll-back-a-change"));
+  for (const item of listings) {
+    const html = pages.get("/" + item.slug);
+    assert.ok(html.includes(`href="/${item.slug}/llms.txt"`));
+    assert.ok(existsSync(new URL(item.slug + "/llms.txt", dist)));
+    const setup = html.split("<h2>How do I set up ")[1];
+    assert.ok(setup, item.slug);
+    if (item.install.type === "llms") {
+      assert.ok(setup.includes("no CLI archive"));
+      assert.ok(!setup.includes("npx t3extensions info"));
+    } else {
+      assert.ok(setup.includes(`npx t3extensions info ${item.ref}`));
+    }
   }
 });

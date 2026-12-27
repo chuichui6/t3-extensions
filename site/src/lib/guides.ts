@@ -5,7 +5,7 @@ type GuideFile = MarkdownInstance<{ title: string; headline: string; summary: st
 const files = import.meta.glob<GuideFile>("../guides/*.md", { eager: true });
 
 const sections = [
-  { title: "Getting started", pages: ["installation", "updates"] },
+  { title: "Getting started", pages: ["installation", "compare", "updates"] },
   { title: "Using the CLI", pages: ["cli", "registries"] },
   { title: "For authors", pages: ["publishing", "schemas"] },
 ];

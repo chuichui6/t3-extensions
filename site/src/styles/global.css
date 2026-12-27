@@ -605,6 +605,13 @@ kbd {
   font-weight: 500;
 }
 
+.tile-summary {
+  margin: 5px 0;
+  color: var(--fg-2);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
 .tile .by {
   margin-top: 2px;
   color: var(--muted);

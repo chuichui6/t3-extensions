@@ -25,6 +25,7 @@ const { listings } = registry;
         <a class="tile" href={`/${item.slug}`} data-search={terms}>
           <div class="shot"><ProductPreview item={item} compact /></div>
           <div class="cap"><b>{item.title}</b></div>
+          <p class="tile-summary">{item.tagline}</p>
           <div class="by">
             {by} · {item.curated ? "Curated" : `${item.ref} · T3\u00a0${item.t3Versions[0]}`}
           </div>

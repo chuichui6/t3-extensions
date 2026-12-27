@@ -11,6 +11,12 @@ If a custom frontend is blank or unresponsive, use the desktop app's **View → 
 
 This switches the interface without deleting your conversations or the files in the active folder.
 
+## Why did the install succeed but nothing changed?
+
+Run `npx t3extensions path` on the computer running T3 Code desktop. Compare the printed folder with the one you selected under **View → Use Custom Frontend**. If you selected an extracted archive instead, updates to the CLI’s active folder won’t change that copy. [Connect the active folder](/docs#connect-t3-code) and check again.
+
+If you ran the installer in a remote terminal, the files may be on another machine. Install locally on the desktop machine before selecting the folder.
+
 ## Check the current frontend
 
 ```sh
@@ -34,6 +40,10 @@ npx t3extensions update
 ```
 
 If the CLI reports a version mismatch, check the author's tested versions before continuing. A local folder or a direct archive has no update manifest. Use `npx t3extensions use` with the new files instead.
+
+## My T3 Code version is different
+
+Check **About T3 Code** and compare the full version with the listing. For a packaged frontend, run `npx t3extensions info @owner/name` with its registered name. Check the author’s release notes for a matching build. A successful download alone cannot establish compatibility.
 
 ## Roll back a change
 

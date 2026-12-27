@@ -191,6 +191,7 @@ export async function buildRegistry() {
     "## Documentation",
     "",
     "- [Installation](https://t3extensions.com/docs)",
+    "- [Compare T3 Code frontends by task](https://t3extensions.com/docs/compare)",
     "- [Updates and recovery](https://t3extensions.com/docs/updates)",
     "- [CLI reference](https://t3extensions.com/docs/cli)",
     "- [Private registries](https://t3extensions.com/docs/registries)",

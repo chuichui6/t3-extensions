@@ -50,6 +50,19 @@ const description = hasAbout && !about.startsWith(item.tagline) && /[.!?]$/.test
   ? summary : item.tagline;
 const url = new URL(`/${item.slug}`, Astro.site).href;
 const screenshots = item.screenshots.map(({ src }) => new URL(src, Astro.site).href);
+// Hand-picked alternatives for visitors deciding between similar workflows.
+const related: Record<string, [string, string]> = {
+  "404-nan/dot-moon": ["tzachbon/agent-map", "follow the child sessions of one thread in the sidebar"],
+  "tzachbon/agent-map": ["404-nan/dot-moon", "see which agents need attention across all your threads"],
+  "decocereus/focus": ["bhekanik/sorted-reply", "pull tasks and decisions out of long answers"],
+  "bhekanik/sorted-reply": ["decocereus/focus", "read the full thread with larger text and shorter lines"],
+  "t3-curated/sidebar-profiles": ["t3-curated/project-shortcuts", "filter projects by which agents are working or waiting"],
+  "t3-curated/project-shortcuts": ["t3-curated/sidebar-profiles", "keep separate sidebar groups for work and personal projects"],
+  "t3-curated/vim-mode": ["mba380/vi3code", "use split panes with keyboard navigation"],
+  "mba380/vi3code": ["t3-curated/vim-mode", "use Vim motions in the prompt editor"],
+};
+const [otherSlug, reason] = related[item.slug] ?? [];
+const alternative = registry.listings.find((entry) => entry.slug === otherSlug);
 const application = {
   "@type": "SoftwareApplication",
   name: item.title,
@@ -82,6 +95,7 @@ const breadcrumb = {
   shortTitle={shortTitle}
   description={description}
   jsonLd={{ mainEntity: application, breadcrumb }}
+  markdown={`/${item.slug}/llms.txt`}
 >
   <div class="container">
     <a href="/#directory" class="back-link"><ArrowLeft aria-hidden="true" /> Directory</a>
@@ -146,22 +160,31 @@ const breadcrumb = {
         )}
       </aside>
 
-      {(hasAbout || item.highlights.length > 0) && (
-        <div>
-          {hasAbout && (
-            <section>
-              <h2>About {item.title}</h2>
-              <p class="note">{about}</p>
-            </section>
-          )}
-          {item.highlights.length > 0 && (
-            <section>
-              <h2>What it changes</h2>
-              <ul class="changes">{item.highlights.map((line) => <li>{line}</li>)}</ul>
-            </section>
-          )}
-        </div>
-      )}
+      <div>
+        {hasAbout && (
+          <section>
+            <h2>About {item.title}</h2>
+            <p class="note">{about}</p>
+          </section>
+        )}
+        {item.highlights.length > 0 && (
+          <section>
+            <h2>What it changes</h2>
+            <ul class="changes">{item.highlights.map((line) => <li>{line}</li>)}</ul>
+          </section>
+        )}
+        <section>
+          <h2>How do I set up {item.title}?</h2>
+          <p class="note">
+            {cmd ? (
+              <>Check the source and version with <code>npx t3extensions info {item.ref}</code>. If you trust this build, open <strong>Install in terminal</strong> and run the command and <a class="text-link" href="/docs#connect-t3-code">connect the active folder in T3 Code</a>.</>
+            ) : (
+              <>Follow the <a class="text-link" href={item.install.url}>author’s guide for {item.title}</a>. This listing requires the author’s setup steps and has no CLI archive.</>
+            )}
+          </p>
+          {alternative && <p class="note">Try <a class="text-link" href={`/${alternative.slug}`}>{alternative.title}</a> if you want to {reason}.</p>}
+        </section>
+      </div>
     </article>
   </div>
 </Layout>

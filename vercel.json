@@ -55,7 +55,7 @@
       ]
     },
     {
-      "source": "/docs/:guide(cli|publishing|registries|schemas|updates).md",
+      "source": "/docs/:guide(compare|cli|publishing|registries|schemas|updates).md",
       "headers": [
         { "key": "Link", "value": "<https://t3extensions.com/docs/:guide>; rel=\"canonical\"" }
       ]
