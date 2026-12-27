@@ -15,7 +15,8 @@
     "0.1.17",
     "0.1.18",
     "0.1.18-nightly.20261225.6774",
-    "0.1.19-nightly.20261226.6820"
+    "0.1.19-nightly.20261226.6820",
+    "0.1.19-nightly.20261227.6872"
   ],
   "tags": [
     "blood",
@@ -25,12 +26,12 @@
   ],
   "install": {
     "type": "github-release",
-    "url": "https://github.com/decocereus/blood-code/releases/download/v1.3.0/blood-code.tar.gz",
-    "sha256": "3e12f0d3d187f525b4c80793fb36ddc6252bf1e84cce9f772c0fd1b6b1aac14a",
+    "url": "https://github.com/decocereus/blood-code/releases/download/v1.3.1/blood-code.tar.gz",
+    "sha256": "d9f60f699b48ab070776cd1633b5d44c1369ab4703e8e9bec8d028b2d33b2b38",
     "builds": {
       "0.1.*": {
-        "url": "https://github.com/decocereus/blood-code/releases/download/v1.3.0/blood-code.tar.gz",
-        "sha256": "3e12f0d3d187f525b4c80793fb36ddc6252bf1e84cce9f772c0fd1b6b1aac14a"
+        "url": "https://github.com/decocereus/blood-code/releases/download/v1.3.1/blood-code.tar.gz",
+        "sha256": "d9f60f699b48ab070776cd1633b5d44c1369ab4703e8e9bec8d028b2d33b2b38"
       }
     }
   },
@@ -52,7 +53,7 @@
       "alt": "The search performance thread in Light Blood."
     }
   ],
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "highlights": [
     "Group related threads, see agents on every connected machine, and follow a yellow branch to answer a question or review a command.",
     "A long conversation reloads in 344 ms versus 744 ms in T3 Code Nightly, without cache in Chrome on an M4 Pro.",
