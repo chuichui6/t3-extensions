@@ -5,7 +5,7 @@ summary: Ask your agent to install a frontend, then connect it to T3 Code once.
 description: Install a frontend with your coding agent or the CLI, then connect it to T3 Code desktop in three steps.
 ---
 
-A custom frontend changes the interface of T3 Code desktop and connects to your existing server. [Compare frontends by task](/docs/compare) or pick one in the [directory](/#directory).
+A custom frontend changes the interface of T3 Code desktop and connects to your existing server. Pick a frontend in the [directory](/#directory).
 
 ## Install with an agent
 
