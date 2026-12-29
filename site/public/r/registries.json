@@ -1,7 +1,4 @@
 {
-  "@404-nan": "https://github.com/404-nan/t3-dot-moon/releases/latest/download/t3-{name}.json",
-  "@bhekanik": "https://raw.githubusercontent.com/bhekanik/t3-extensions/main/t3/{name}.json",
   "@decocereus": "https://raw.githubusercontent.com/decocereus/t3-extensions/main/t3/{name}.json",
-  "@mba380": "https://raw.githubusercontent.com/MBA380/vi3code/main/t3/{name}.json",
   "@tzachbon": "https://raw.githubusercontent.com/tzachbon/custom-frontends/main/t3/{name}.json"
 }

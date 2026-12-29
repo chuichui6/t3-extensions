@@ -15,7 +15,6 @@ T3 Code watches `~/.t3-extensions/active` after you select it in View > Use Cust
 ## Documentation
 
 - [Installation](https://t3extensions.com/docs)
-- [Compare T3 Code frontends by task](https://t3extensions.com/docs/compare)
 - [Updates and recovery](https://t3extensions.com/docs/updates)
 - [CLI reference](https://t3extensions.com/docs/cli)
 - [Private registries](https://t3extensions.com/docs/registries)
@@ -34,13 +33,8 @@ T3 Code watches `~/.t3-extensions/active` after you select it in View > Use Cust
 
 ## Current listings
 
-- [Dot Moon](https://t3extensions.com/404-nan/dot-moon) by 404-nan (@404-nan/dot-moon, CLI install, agent guide: https://t3extensions.com/404-nan/dot-moon/llms.txt): See every agent you run on one page, and which ones are waiting for you.
-- [Sorted Reply](https://t3extensions.com/bhekanik/sorted-reply) by Bhekani Khumalo (@bhekanik/sorted-reply, CLI install, agent guide: https://t3extensions.com/bhekanik/sorted-reply/llms.txt): Split long agent replies into decisions, checkable tasks, and folded details.
-- [Blood Code](https://t3extensions.com/decocereus/blood-code) by decocereus (@decocereus/blood-code, CLI install, agent guide: https://t3extensions.com/decocereus/blood-code/llms.txt): Custom frontend for T3 Code, written in Blood and compiled to WebAssembly.
 - [Focus](https://t3extensions.com/decocereus/focus) by decocereus (@decocereus/focus, CLI install, agent guide: https://t3extensions.com/decocereus/focus/llms.txt): A reading mode for long threads in T3 Code.
-- [vi3code](https://t3extensions.com/mba380/vi3code) by MBA380 (@mba380/vi3code, CLI install, agent guide: https://t3extensions.com/mba380/vi3code/llms.txt): Keyboard-first, Vim-native custom frontend for T3 Code with split panes.
 - [Agent Map](https://t3extensions.com/tzachbon/agent-map) by Zach (@tzachbon/agent-map, CLI install, agent guide: https://t3extensions.com/tzachbon/agent-map/llms.txt): See every session's side chats and subagents in the sidebar.
-- [Voice Call](https://t3extensions.com/tzachbon/voice-call) by Zach (@tzachbon/voice-call, CLI install, agent guide: https://t3extensions.com/tzachbon/voice-call/llms.txt): Talk to any chat out loud while its agent works.
 - [Aperture](https://t3extensions.com/t3-curated/aperture) by Roland Sherwin (@t3-curated/aperture, author guide, agent guide: https://t3extensions.com/t3-curated/aperture/llms.txt): Rewrite a selected passage in an agent reply.
 - [bot2bot Inbox](https://t3extensions.com/t3-curated/bot2bot-inbox) by Dusan Zabrodsky (@t3-curated/bot2bot-inbox, author guide, agent guide: https://t3extensions.com/t3-curated/bot2bot-inbox/llms.txt): Turn messages from other bots into editable drafts.
 - [G3code](https://t3extensions.com/t3-curated/g3code) by Gaetan Semet (@t3-curated/g3code, CLI install, agent guide: https://t3extensions.com/t3-curated/g3code/llms.txt): Group projects into Realms and see which agents need you.

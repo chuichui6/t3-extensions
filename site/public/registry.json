@@ -2,204 +2,12 @@
   "schemaVersion": 2,
   "site": "https://t3extensions.com",
   "registriesUrl": "https://t3extensions.com/r/registries.json",
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-23",
   "registries": {
-    "@404-nan": "https://github.com/404-nan/t3-dot-moon/releases/latest/download/t3-{name}.json",
-    "@bhekanik": "https://raw.githubusercontent.com/bhekanik/t3-extensions/main/t3/{name}.json",
     "@decocereus": "https://raw.githubusercontent.com/decocereus/t3-extensions/main/t3/{name}.json",
-    "@mba380": "https://raw.githubusercontent.com/MBA380/vi3code/main/t3/{name}.json",
     "@tzachbon": "https://raw.githubusercontent.com/tzachbon/custom-frontends/main/t3/{name}.json"
   },
   "listings": [
-    {
-      "highlights": [
-        "Every running agent under what started it: subagents, workflows, goals, loops and agents in the cloud",
-        "Your limits, what waits for you and your computer's free room on the same page",
-        "The page an agent is building opens beside its thread with one click",
-        "A board where moving a card starts, pauses or finishes the work",
-        "Agents with a face, a job and their own threads. Drop work on one to hand it over",
-        "The moon is the context meter: full at 0%, almost gone at 92%"
-      ],
-      "name": "dot-moon",
-      "title": "Dot Moon",
-      "tagline": "See every agent you run on one page, and which ones are waiting for you.",
-      "description": "Open the Cockpit and one page shows what is waiting for you, every agent that is running and what is left of your limits. Subagents, a whole swarm of them too, workflows and agents in the cloud are listed under what started them. Click a page an agent is building, and it opens beside its thread. The board has five columns, and moving a card really starts, pauses or finishes the work. Every agent you keep gets a face, a job and its own threads. Drag a thread onto one, press Hand over, and it carries on from there. The small moon in the thread is the context meter. Dot Moon speaks 11 languages. Based on Captains by SoulSniper-V2.",
-      "author": {
-        "name": "404-nan",
-        "handle": "@404-nan",
-        "url": "https://github.com/404-nan"
-      },
-      "repo": "https://github.com/404-nan/t3-dot-moon",
-      "tags": [
-        "agents",
-        "kanban",
-        "usage-limits",
-        "dashboard",
-        "sidebar",
-        "theme",
-        "drag-and-drop"
-      ],
-      "screenshots": [
-        {
-          "src": "https://raw.githubusercontent.com/404-nan/t3-dot-moon/v1.5.3/media/hero.webp",
-          "alt": "Dragging a thread onto an agent that stands on the moon"
-        },
-        {
-          "src": "https://raw.githubusercontent.com/404-nan/t3-dot-moon/v1.5.3/media/board.webp",
-          "alt": "The board: five columns from Up next to Done, with a card on its way to Working"
-        },
-        {
-          "src": "https://raw.githubusercontent.com/404-nan/t3-dot-moon/v1.5.3/media/meter.webp",
-          "alt": "The moon going from full to a thin crescent as the context goes from 12% to 91%"
-        },
-        {
-          "src": "https://raw.githubusercontent.com/404-nan/t3-dot-moon/v1.5.3/media/light.webp",
-          "alt": "Dot Moon in light mode"
-        }
-      ],
-      "t3Versions": [
-        "0.1.17"
-      ],
-      "install": {
-        "type": "github-release",
-        "url": "https://github.com/404-nan/t3-dot-moon/releases/download/v1.5.3/dot-moon.tgz",
-        "sha256": "ae1c610c557d27975d0022a074d9dae9d9d83b9191878d4f0e1dc7399b2ec115"
-      },
-      "updatedAt": "2026-12-25",
-      "slug": "404-nan/dot-moon",
-      "ref": "@404-nan/dot-moon",
-      "namespace": "@404-nan",
-      "manifestUrl": "https://github.com/404-nan/t3-dot-moon/releases/latest/download/t3-dot-moon.json",
-      "kind": "frontend",
-      "trust": "frontend"
-    },
-    {
-      "highlights": [],
-      "name": "sorted-reply",
-      "title": "Sorted Reply",
-      "tagline": "Split long agent replies into decisions, checkable tasks, and folded details.",
-      "description": "Sorts each finished agent reply into a short result, questions you answer in place, tasks you can tick, ask about or hand back to the agent, and folded details. Commands are copied from the reply exactly. If it is not sure whether something needs you, it shows it to you. The original reply stays one click away. Needs you (Cmd+Shift+Y or Ctrl+Shift+Y) collects the questions and tasks from every thread, with dates, checklists and private notes. It also shows new results, long replies in a comfortable reader, and every pull request, file and link. The setup helps you choose a sorting model: one from an account that T3 Code is already connected to, such as Claude or Codex, a free one on your computer with Ollama or LM Studio, an API key from OpenAI, Anthropic, Google Gemini, OpenRouter and seven other services, or your own OpenAI-compatible server.",
-      "author": {
-        "name": "Bhekani Khumalo",
-        "handle": "@bhekanik",
-        "twitter": "@bhekanik",
-        "url": "https://github.com/bhekanik"
-      },
-      "repo": "https://github.com/bhekanik/t3-extensions",
-      "t3Versions": [
-        "0.1.17"
-      ],
-      "tags": [
-        "productivity",
-        "triage",
-        "reading",
-        "ollama"
-      ],
-      "install": {
-        "type": "github-release",
-        "url": "https://github.com/bhekanik/t3-extensions/releases/download/sorted-reply-0.1.17-13/sorted-reply.tar.gz",
-        "sha256": "f539bfe846e69851a0505b17022ca26eb92fea33fc277c4bc3fb5f9c46e69ead",
-        "builds": {
-          "0.1.17": {
-            "url": "https://github.com/bhekanik/t3-extensions/releases/download/sorted-reply-0.1.17-13/sorted-reply.tar.gz",
-            "sha256": "f539bfe846e69851a0505b17022ca26eb92fea33fc277c4bc3fb5f9c46e69ead"
-          }
-        }
-      },
-      "screenshots": [
-        {
-          "src": "/listing-images/9ee8e830280b64f37f0d83f42e5674e9d5ecc7306983e19b8a3ffcce42372863.webp",
-          "alt": "Sorted Reply card with the result first, then questions with their context and options, tasks with the exact command to run, and folded sections."
-        },
-        {
-          "src": "/listing-images/91a563a7b9c00c24040f3a94d85c645974366fb3aef9003401717a90a0e9dc6b.webp",
-          "alt": "The Needs you window with a question and its options, an item marked Might need you with the agent's own words, a search field and a list of views."
-        },
-        {
-          "src": "/listing-images/d19dc2afd650804a1b83e78240be5d61b6808064c2b085ce4b830f0640e6a2ce.webp",
-          "alt": "The Tasks view: one task for today with a flag, a checklist and private notes, and one for next week. Each has an Ask button."
-        },
-        {
-          "src": "/listing-images/782bc66fbdf51725df543efec52d435ce3bdd1a2aafb57c943acd17024d32d42.webp",
-          "alt": "The setup with five choices: a model you already use in T3 Code, Ollama, an API key, LM Studio and another server. Each says what it needs and where replies go."
-        }
-      ],
-      "updatedAt": "2026-12-27",
-      "slug": "bhekanik/sorted-reply",
-      "ref": "@bhekanik/sorted-reply",
-      "namespace": "@bhekanik",
-      "manifestUrl": "https://raw.githubusercontent.com/bhekanik/t3-extensions/main/t3/sorted-reply.json",
-      "kind": "frontend",
-      "trust": "frontend"
-    },
-    {
-      "highlights": [
-        "Group related threads, see agents on every connected machine, and follow a yellow branch to answer a question or review a command.",
-        "A long conversation reloads in 344 ms versus 744 ms in T3 Code Nightly, without cache in Chrome on an M4 Pro.",
-        "Choose Dark Blood, Light Blood or your T3 Code theme, with animated Blood Icons. Blood Mode opens with a one-minute ride."
-      ],
-      "name": "blood-code",
-      "title": "Blood Code",
-      "tagline": "Custom frontend for T3 Code, written in Blood and compiled to WebAssembly.",
-      "description": "Blood Code connects to your existing T3 Code server. The client uses Blood to process incoming messages, highlight code and render diffs. As agents stream replies, the renderer updates only the parts of the page that change.",
-      "author": {
-        "name": "decocereus",
-        "handle": "@decocereus",
-        "twitter": "@decocereus",
-        "url": "https://github.com/decocereus"
-      },
-      "repo": "https://github.com/decocereus/blood-code",
-      "t3Versions": [
-        "0.1.17",
-        "0.1.18",
-        "0.1.18-nightly.20261225.6774",
-        "0.1.19-nightly.20261226.6820",
-        "0.1.19-nightly.20261227.6872",
-        "0.1.19-nightly.20261228.6911"
-      ],
-      "tags": [
-        "blood",
-        "wasm",
-        "theme",
-        "performance"
-      ],
-      "install": {
-        "type": "github-release",
-        "url": "https://github.com/decocereus/blood-code/releases/download/v1.3.2/blood-code.tar.gz",
-        "sha256": "2c27909d6f10c5464e0a1ca99dbff29fe5f6d0db3a80232ce3c63366adaa32c3",
-        "builds": {
-          "0.1.*": {
-            "url": "https://github.com/decocereus/blood-code/releases/download/v1.3.2/blood-code.tar.gz",
-            "sha256": "2c27909d6f10c5464e0a1ca99dbff29fe5f6d0db3a80232ce3c63366adaa32c3"
-          }
-        }
-      },
-      "screenshots": [
-        {
-          "src": "/listing-images/5755d9c9d029c2bcf8bf65925b96bee6bad91da7adc378ba205e3ab1d70b3484.webp",
-          "alt": "Blood Mode with the Speed group expanded and an agent working on search performance."
-        },
-        {
-          "src": "/listing-images/69cfca4686eaf35d72a8e9acd17151bace81ae142863160aeb9968a86aa50d3a.webp",
-          "alt": "All agents highlights a thread waiting for input in the Ship 1.0 group."
-        },
-        {
-          "src": "/listing-images/954a0783912b3756ac5b10b5365bbfe74198481692395d0d7ab1dde36caa2f5b.webp",
-          "alt": "The search performance thread in Dark Blood."
-        },
-        {
-          "src": "/listing-images/c81c216f846002cdcb09642cba9f09430f677fecdf81ea4b2d1ea55a71bfd78d.webp",
-          "alt": "The search performance thread in Light Blood."
-        }
-      ],
-      "updatedAt": "2026-12-28",
-      "slug": "decocereus/blood-code",
-      "ref": "@decocereus/blood-code",
-      "namespace": "@decocereus",
-      "manifestUrl": "https://raw.githubusercontent.com/decocereus/t3-extensions/main/t3/blood-code.json",
-      "kind": "frontend",
-      "trust": "frontend"
-    },
     {
       "highlights": [],
       "name": "focus",
@@ -249,84 +57,19 @@
       "trust": "frontend"
     },
     {
-      "highlights": [
-        "Full Vim modal navigation, leader/which-key chords, jump-list (Ctrl+o/i), and Ex commands",
-        "Vertical split panes for side-by-side worktrees and /btw side chats",
-        "Inline code-review comments, per-turn & full-thread diffs, and Unified/Split toggle",
-        "Full upstream slash commands (/btw, /side, /clear, /secret, /fork, /model, /usage-limits) & workspace skill discovery",
-        "Integrated Diff, Files/Ripgrep, live-port Browser preview, and multi-tab xterm PTY inspector"
-      ],
-      "name": "vi3code",
-      "title": "vi3code",
-      "tagline": "Keyboard-first, Vim-native custom frontend for T3 Code with split panes.",
-      "description": "A standalone, keyboard-first custom frontend for T3 Code with full Vim modal navigation, leader/which-key chords, vertical split workspaces, inline code-review comments, per-turn diffs, prompt stash, fuzzy switching, full slash command & skill discovery, and integrated diff/files/browser/terminal inspector panes—built directly against the upstream T3 Code protocol with no fork required.",
-      "author": {
-        "name": "MBA380",
-        "handle": "@MBA380",
-        "url": "https://github.com/MBA380"
-      },
-      "repo": "https://github.com/MBA380/vi3code",
-      "t3Versions": [
-        "0.1.18"
-      ],
-      "tags": [
-        "vim",
-        "keyboard",
-        "split-panes",
-        "frontend"
-      ],
-      "install": {
-        "type": "github-release",
-        "url": "https://github.com/MBA380/vi3code/releases/download/v0.2.3/vi3code.tar.gz",
-        "sha256": "9a785bb4d3bf2b21f9580c3ef44854c0e6109985b86512358c014c4a30a3cf9c",
-        "builds": {
-          "0.1.18": {
-            "url": "https://github.com/MBA380/vi3code/releases/download/v0.2.3/vi3code.tar.gz",
-            "sha256": "9a785bb4d3bf2b21f9580c3ef44854c0e6109985b86512358c014c4a30a3cf9c"
-          }
-        }
-      },
-      "screenshots": [
-        {
-          "src": "https://raw.githubusercontent.com/MBA380/vi3code/main/docs/screenshots/ridge-navigation.gif",
-          "alt": "Keyboard shortcuts move through the vi3code sidebar, open a split, switch panes, find a thread and review its diff before a brief browser preview."
-        },
-        {
-          "src": "https://raw.githubusercontent.com/MBA380/vi3code/main/docs/screenshots/ridge-split.webp",
-          "alt": "Two threads side by side in vi3code, with the Sunset Ridge trail card on the left and its elevation chart on the right."
-        },
-        {
-          "src": "https://raw.githubusercontent.com/MBA380/vi3code/main/docs/screenshots/ridge-shortcuts.webp",
-          "alt": "The Space shortcut menu beside the Ridge project’s thread list and active conversation."
-        },
-        {
-          "src": "https://raw.githubusercontent.com/MBA380/vi3code/main/docs/screenshots/ridge-inspectors.webp",
-          "alt": "Two vi3code inspector views. Press gd to review a TypeScript diff with inline comments or gb to preview the Ridge trail guide in the built-in browser with Vim link hints."
-        }
-      ],
-      "updatedAt": "2026-12-28",
-      "slug": "mba380/vi3code",
-      "ref": "@mba380/vi3code",
-      "namespace": "@mba380",
-      "manifestUrl": "https://raw.githubusercontent.com/MBA380/vi3code/main/t3/vi3code.json",
-      "kind": "frontend",
-      "trust": "frontend"
-    },
-    {
       "highlights": [],
       "name": "agent-map",
       "title": "Agent Map",
       "tagline": "See every session's side chats and subagents in the sidebar.",
-      "description": "Use the chevrons to open or close any session, subagent or group, or collapse everything at once. Side chats come first, and clicking one opens it beside its main chat. The one you have open is highlighted. Settle side chats one at a time or all at once. Subagents nest under the agent that started them, and settled ones stay behind a count. Also draws a chat's workflow runs as a graph.",
+      "description": "Use the chevrons to open or close any session, subagent or group, or collapse everything at once. Side chats come first, and clicking one opens it beside its main chat. Subagents nest under the agent that started them, and settled ones stay behind a count. Also draws a chat's workflow runs as a graph.",
       "author": {
         "name": "Zach",
         "handle": "@tzachbon",
         "twitter": "@tzachbonfil",
         "url": "https://github.com/tzachbon"
       },
-      "repo": "https://github.com/tzachbon/t3code-custom-frontends",
+      "repo": "https://github.com/tzachbon/custom-frontends",
       "t3Versions": [
-        "0.1.18",
         "0.1.17"
       ],
       "tags": [
@@ -337,102 +80,34 @@
       ],
       "install": {
         "type": "github-release",
-        "url": "https://github.com/tzachbon/t3code-custom-frontends/releases/download/agent-map-0.1.18-1/agent-map.tar.gz",
-        "sha256": "c3728d49fe4aa9432a96b6ae4dbc10cf3b440f0b63b67685bc95b7b44a4f3214",
+        "url": "https://github.com/tzachbon/custom-frontends/releases/download/agent-map-0.1.17-2/agent-map.tar.gz",
+        "sha256": "e118e9ecc135571de12540fc6de3a196f63b749b49e0bc46dbf16c1f4ab44bda",
         "builds": {
-          "0.1.18": {
-            "url": "https://github.com/tzachbon/t3code-custom-frontends/releases/download/agent-map-0.1.18-1/agent-map.tar.gz",
-            "sha256": "c3728d49fe4aa9432a96b6ae4dbc10cf3b440f0b63b67685bc95b7b44a4f3214"
-          },
           "0.1.17": {
-            "url": "https://github.com/tzachbon/t3code-custom-frontends/releases/download/agent-map-0.1.17-4/agent-map.tar.gz",
-            "sha256": "2bce20938ccff0baae643151ad8f2835234912abd2411090dda308a8dadbcc53"
+            "url": "https://github.com/tzachbon/custom-frontends/releases/download/agent-map-0.1.17-2/agent-map.tar.gz",
+            "sha256": "e118e9ecc135571de12540fc6de3a196f63b749b49e0bc46dbf16c1f4ab44bda"
           }
         }
       },
       "screenshots": [
         {
-          "src": "/listing-images/88eab7c319c43cd3315603bfb197bb0716ef13c68e6175b6d67ee791af0200e5.webp",
+          "src": "/listing-images/3787d75b8d53f8e5d2d0f900fca75aa0082e20e3c0287773f43d46eef0c4797a.webp",
           "alt": "Preview screenshot"
         },
         {
-          "src": "/listing-images/13ae90e97d722ecab0df23128c02ce6ce8eeacfd11b897e3071eb63f8972b2b5.webp",
+          "src": "/listing-images/1e6867a784eaf61ee36a802c685b0d85c6df96277044a9f61bfada0816e153ab.webp",
           "alt": "Preview screenshot"
         },
         {
-          "src": "/listing-images/95b879383f60aaf111516eeb793b7afad29b28cb09bf7490c81fc646ca7e0d07.webp",
+          "src": "/listing-images/6e5b7a54b50ab2a1a5bfaf9399dfdb5ea01321789adfccf3fa51a70da831c115.webp",
           "alt": "Preview screenshot"
         }
       ],
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-23",
       "slug": "tzachbon/agent-map",
       "ref": "@tzachbon/agent-map",
       "namespace": "@tzachbon",
       "manifestUrl": "https://raw.githubusercontent.com/tzachbon/custom-frontends/main/t3/agent-map.json",
-      "kind": "frontend",
-      "trust": "frontend"
-    },
-    {
-      "highlights": [],
-      "name": "voice-call",
-      "title": "Voice Call",
-      "tagline": "Talk to any chat out loud while its agent works.",
-      "description": "Click the sound wave in the message box and start talking, in a new chat or an open one. Ask what happened in the chat, or ask for work: it goes to that chat's own agent, Codex or Claude, and the voice tells you when it's done. Drag the call anywhere in the chat, and mute your microphone or the agent's voice separately. Needs Node.js and a Codex CLI signed in with ChatGPT on the same PC. Your voice, the chat's recent messages and its project, plan and latest steps go to OpenAI, even in Claude chats. The character is adapted from Particle Agent by Ahmed Raza (movin.design), MIT License.",
-      "author": {
-        "name": "Zach",
-        "handle": "@tzachbon",
-        "twitter": "@tzachbonfil",
-        "url": "https://github.com/tzachbon"
-      },
-      "repo": "https://github.com/tzachbon/t3code-custom-frontends",
-      "t3Versions": [
-        "0.1.18",
-        "0.1.17"
-      ],
-      "tags": [
-        "voice",
-        "calls",
-        "codex",
-        "claude"
-      ],
-      "install": {
-        "type": "github-release",
-        "url": "https://github.com/tzachbon/t3code-custom-frontends/releases/download/voice-call-0.1.18-1/voice-call.tar.gz",
-        "sha256": "138e21ac34ace779bc7898cbace0b72f0a54b303b252a9eb5f09377fed5e4400",
-        "builds": {
-          "0.1.18": {
-            "url": "https://github.com/tzachbon/t3code-custom-frontends/releases/download/voice-call-0.1.18-1/voice-call.tar.gz",
-            "sha256": "138e21ac34ace779bc7898cbace0b72f0a54b303b252a9eb5f09377fed5e4400"
-          },
-          "0.1.17": {
-            "url": "https://github.com/tzachbon/t3code-custom-frontends/releases/download/voice-call-0.1.17-2/voice-call.tar.gz",
-            "sha256": "d3ace263717477027e087b0f5abe4a8385d597a73bd458beee64e4d52b012e7d"
-          }
-        }
-      },
-      "screenshots": [
-        {
-          "src": "https://raw.githubusercontent.com/tzachbon/t3code-custom-frontends/main/previews/voice-call.gif",
-          "alt": "Clicking the sound wave opens a voice call, the spoken request becomes a message in the chat, and the agent answers that the button is now green"
-        },
-        {
-          "src": "/listing-images/c9f2b1374cb6e38b7cfb64c27056b2c0507eea0882d1afe1ca25922efcf246d3.webp",
-          "alt": "Preview screenshot"
-        },
-        {
-          "src": "/listing-images/c5b99da7a24e0aa2ca6789c7017f3cc59fa6f826e150afc00a0dc3dc169a5f4f.webp",
-          "alt": "Preview screenshot"
-        },
-        {
-          "src": "/listing-images/abd9faf3174120c09e021184419b26a4c3a0770c1fda8d0fc4e4edc4706d2ead.webp",
-          "alt": "Preview screenshot"
-        }
-      ],
-      "updatedAt": "2026-12-26",
-      "slug": "tzachbon/voice-call",
-      "ref": "@tzachbon/voice-call",
-      "namespace": "@tzachbon",
-      "manifestUrl": "https://raw.githubusercontent.com/tzachbon/custom-frontends/main/t3/voice-call.json",
       "kind": "frontend",
       "trust": "frontend"
     },
