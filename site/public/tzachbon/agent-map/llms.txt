@@ -6,9 +6,10 @@ Agent Map by Zach (@tzachbon) is an unofficial custom frontend for T3 Code. It i
 
 - Listing: https://t3extensions.com/tzachbon/agent-map
 - Manifest: https://raw.githubusercontent.com/tzachbon/custom-frontends/main/t3/agent-map.json
-- Source: https://github.com/tzachbon/custom-frontends
-- Tested T3 Code versions: 0.1.17
-- Archive SHA-256: e118e9ecc135571de12540fc6de3a196f63b749b49e0bc46dbf16c1f4ab44bda
+- Source: https://github.com/tzachbon/t3code-custom-frontends
+- Tested T3 Code versions: 0.1.18, 0.1.17
+- Archive SHA-256: c3728d49fe4aa9432a96b6ae4dbc10cf3b440f0b63b67685bc95b7b44a4f3214
+- Archive SHA-256 for 0.1.17: 2bce20938ccff0baae643151ad8f2835234912abd2411090dda308a8dadbcc53
 
 ## 1. Ask first
 
@@ -18,11 +19,13 @@ Show the user this warning word for word before installing anything:
 > conversations and projects, use your connected environments, and run commands with
 > your permissions. Only install it if you trust the source repository.
 
-Show the user the source URL (https://github.com/tzachbon/custom-frontends) and tested T3 version (0.1.17), then ask:
+Show the user the source URL (https://github.com/tzachbon/t3code-custom-frontends) and tested T3 version (0.1.18, 0.1.17), then ask:
 
 1. Install Agent Map (@tzachbon/agent-map)? Stop unless the answer is an explicit yes.
 
 ## 2. Install
+
+Set the `T3_VERSION` environment variable for this command to the exact version shown in About T3 Code. This selects the matching archive even when the CLI cannot detect the desktop version.
 
 Verify Node.js 18+ and npm are available (`node -v && npm -v`), then run:
 
