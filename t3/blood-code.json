@@ -28,12 +28,12 @@
   ],
   "install": {
     "type": "github-release",
-    "url": "https://github.com/decocereus/blood-code/releases/download/v1.3.6/blood-code.tar.gz",
-    "sha256": "d4d96dbf809e6e69f7eaaddb525960f5ae7d18bd945987055c1ca74b9d1974f2",
+    "url": "https://github.com/decocereus/blood-code/releases/download/v1.3.7/blood-code.tar.gz",
+    "sha256": "d9ff4c9b72f9e10972f99b29de95068b9bcf7e3a9d65096259cacb139ede73fa",
     "builds": {
       "0.1.*": {
-        "url": "https://github.com/decocereus/blood-code/releases/download/v1.3.6/blood-code.tar.gz",
-        "sha256": "d4d96dbf809e6e69f7eaaddb525960f5ae7d18bd945987055c1ca74b9d1974f2"
+        "url": "https://github.com/decocereus/blood-code/releases/download/v1.3.7/blood-code.tar.gz",
+        "sha256": "d9ff4c9b72f9e10972f99b29de95068b9bcf7e3a9d65096259cacb139ede73fa"
       }
     }
   },
